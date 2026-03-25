@@ -1,0 +1,55 @@
+{
+  "groups": {
+    "120363370621022299@g.us": {
+      "prefix": "/",
+      "users": {},
+      "ww": {
+        "owner": "92015463297202@lid",
+        "phase": "lobby",
+        "day": 0,
+        "players": [
+          "92015463297202@lid",
+          "103203920207988@lid"
+        ],
+        "alive": [],
+        "roles": {},
+        "votes": {},
+        "log": [],
+        "nightActions": {
+          "evilKill": null,
+          "doctorProtect": null,
+          "bodyguardGuard": null,
+          "escortBlock": null,
+          "seerChecks": {},
+          "wolfSeerChecks": {},
+          "vigilanteShot": null,
+          "survivorVest": null,
+          "skips": {}
+        },
+        "pending": {
+          "hunterShots": {},
+          "afterPhase": null
+        },
+        "states": {
+          "princeSaved": {},
+          "vigilanteBullets": {},
+          "survivorVests": {}
+        }
+      }
+    }
+  },
+  "userMeta": {
+    "120363370621022299@g.us": {
+      "wwGroup": null,
+      "nickname": null
+    },
+    "92015463297202@lid": {
+      "wwGroup": "120363370621022299@g.us",
+      "nickname": "hiru"
+    },
+    "103203920207988@lid": {
+      "wwGroup": "120363370621022299@g.us",
+      "nickname": "mahirugay"
+    }
+  }
+}
